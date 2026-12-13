@@ -2,10 +2,13 @@
 name = "flappy"
 version = "0.1.0"
 edition = "2024"
+repository = "https://github.com/kaden126/flappy"
+description = "A fun flappy bird clone, made with bevy!"
+license = "MIT"
 
 [dependencies]
 bevy = { version = "0.20.1", features = ["2d"] }
-rand = "0.10.4"
+rand = "0.10.5"
 
 # Enable a small amount of optimization in the dev profile.
 [profile.dev]
